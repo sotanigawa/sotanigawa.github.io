@@ -5,7 +5,7 @@ description: 谷川綜太郎（Sotaro Tanigawa）の個人的なウェブサイ�
 
 # 谷川綜太郎（Sotaro Tanigawa）
 
-分析哲学の方法で、認識論の問題を研究しています。[GitHub](https://github.com/sotanigawa)ではソフトウェアも公開しています。
+分析哲学の方法で、認識論の問題を研究しています。[ノート](/notes/)や[ソフトウェア](https://github.com/sotanigawa)も公開しています。
 
 ## 論文
 

@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://sotanigawa.github.io/sitemap.xml
 Sitemap: https://sotanigawa.github.io/docs/sitemap.xml
+Sitemap: https://sotanigawa.github.io/notes/sitemap.xml
